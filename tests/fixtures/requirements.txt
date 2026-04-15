@@ -1,0 +1,6 @@
+# Known vulnerable versions for testing dependency scanning
+django==3.2.0
+requests==2.25.0
+pillow==9.0.0
+flask==1.0.0
+pyyaml==5.3.1
